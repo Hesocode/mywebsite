@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+    <title>MindterN | Opportunities</title>
+
+</head>
+<body>
+
+  <header>
+    <nav>
+      <div class="logo"><i>MindterN</i></div>
+      <div class="menu-toggle" id="menu-toggle">&#9776;</div>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="opportunities.html" class="active">Opportunities</a></li>
+        <li><a href="login.html">Login</a></li>
+        <li><a href="register.html" class="btn">Register</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="content fade">
+    <h2>Available Internship Opportunities</h2>
+    <p>Search and apply for internships across Mindanao.</p>
+
+    <div class="search-filter">
+      <input type="text" id="searchInput" placeholder="Search by title or company">
+      <div class="filters">
+        <button class="filter-btn active" data-category="all">All</button>
+        <button class="filter-btn" data-category="IT">IT</button>
+        <button class="filter-btn" data-category="Design">Design</button>
+        <button class="filter-btn" data-category="Engineering">Engineering</button>
+      </div>
+    </div>
+
+    <div class="cards" id="internshipList">
+      <div class="card" data-category="IT">
+        <h3>Web Developer Intern</h3>
+        <p>Davao City | ABC Tech</p>
+        <p>Assist in front-end development and web updates using HTML, CSS, and JavaScript.</p>
+        <button>Apply Now</button>
+      </div>
+
+      <div class="card" data-category="Design">
+        <h3>Graphic Design Intern</h3>
+        <p>Cagayan de Oro | MindDesign Studio</p>
+        <p>Create posters, social media layouts, and branding materials.</p>
+        <button>Apply Now</button>
+      </div>
+
+      <div class="card" data-category="Engineering">
+        <h3>Mechanical Engineering Intern</h3>
+        <p>General Santos | TechWorks Co.</p>
+        <p>Participate in field inspections and assist in technical reports.</p>
+        <button>Apply Now</button>
+      </div>
+
+      <div class="card" data-category="IT">
+        <h3>Data Analyst Intern</h3>
+        <p>Davao del Sur | MindData Analytics</p>
+        <p>Analyze datasets and assist in creating dashboards using Python or Excel.</p>
+        <button>Apply Now</button>
+      </div>
+
+      <div class="card" data-category="Design">
+        <h3>UI/UX Intern</h3>
+        <p>Butuan City | PixelWave Digital</p>
+        <p>Work with developers to improve the usability of web and mobile apps.</p>
+        <button>Apply Now</button>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>Ready to apply? Join MindterN today and start your journey.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

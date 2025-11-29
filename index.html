@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
+
+<script>
+  if ("serviceWorker" in navigator) {
+    navigator.serviceWorker.register("service-worker.js")
+  }
+</script>
+   <title>MindterN | Home</title>
+</head>
+<body>
+
+  <header>
+    <nav>
+      <div class="logo"><i >MindterN</i></div>
+      <div class="menu-toggle" id="menu-toggle">&#9776;</div>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="opportunities.html">Opportunities</a></li>
+        <li><a href="login.html">Login</a></li>
+        <li><a href="register.html" class="btn">Register</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero fade">
+    <h1>Find Internships in Mindanao</h1>
+    <p>Connecting students to real companies across Davao, CDO, and General Santos.</p>
+    <a href="opportunities.html" class="btn-primary">Explore Now</a>
+  </section>
+
+  <!-- About Section -->
+  <section class="about fade">
+    <h2>About MindterN</h2>
+    <p>MindterN helps college students in Mindanao find internship programs that match their skills and interests. We partner with local businesses, startups, and tech communities to provide real-world experience and build career connections within the region.</p>
+    <p>Our goal is to bridge education and employment for every Mindanaoan student ready to grow in the digital world.</p>
+  </section>
+
+  <!-- Industries Section -->
+  <section class="industries fade">
+    <h2>Featured Industries</h2>
+    <div class="industry-cards">
+      <div class="industry-card">
+  <img src="It.jpg" alt="IT Industry">
+  <h3>Information Technology</h3>
+  <p>Intern with Mindanao-based IT firms and startups focused on web and software development.</p>
+</div>
+      <div class="industry-card">
+      <img src="Dm.jpg" alt="Dm Industry">
+        <h3>Design and Media</h3>
+        <p>Gain hands-on experience in creative agencies and digital marketing teams.</p>
+      </div>
+      <div class="industry-card">
+      <img src="Eng.jpg" alt="IT Industry">
+        <h3>Engineering</h3>
+        <p>Work with industrial companies in Davao and Cagayan de Oro for technical projects and fieldwork.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section class="testimonials fade">
+    <h2>What Students Say</h2>
+    <div class="testimonial-cards">
+      <div class="testimonial">
+  <img src="pfp1.jpg" alt="Student">
+  <p>"MindterN helped me find my internship in Davao City in two days."</p>
+  <h4>Carlo, BSIT</h4>
+</div>
+
+<div class="testimonial">
+  <img src="pfp2.jpg" alt="Student">
+  <p>"I found my first design internship in CDO through MindterN. It gave me the confidence to start my career."</p>
+  <h4>- Rhea, Multimedia Arts Student</h4>
+</div>
+
+<div class="testimonial">  
+<img src="pfp3.jpg" alt="Student">
+        <p>"MindterN connects students and companies in Mindanao faster than traditional job portals."</p>
+        <h4>- Mark, Engineering Intern</h4>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 MindterN. Built for Mindanao students.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
